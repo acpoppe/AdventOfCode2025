@@ -11,3 +11,4 @@ I don't have any specific objective with these, so projects may be in whatever l
 | 1   | Day 1: Secret Entrance                 | [Day 1](https://adventofcode.com/2025/day/1) - [Part 2](https://adventofcode.com/2025/day/1#part2)    | Python      |
 | 2   | Day 2: Gift Shop                       | [Day 2](https://adventofcode.com/2025/day/2) - [Part 2](https://adventofcode.com/2025/day/2#part2)    | Python      |
 | 3   | Day 3: Lobby                           | [Day 3](https://adventofcode.com/2025/day/3) - [Part 2](https://adventofcode.com/2025/day/3#part2)    | Python      |
+| 4   | Day 4: Printing Department             | [Day 4](https://adventofcode.com/2025/day/4) - [Part 2](https://adventofcode.com/2025/day/4#part2)    | Python      |
